@@ -134,6 +134,23 @@ export default function HomePage() {
             </article>
           ))}
         </div>
+
+        <div className="mt-12 flex flex-col items-center justify-between gap-6 rounded-3xl border border-blue-100 bg-blue-50/80 p-6 sm:flex-row sm:p-8">
+          <div>
+            <span className="font-mono text-xs font-bold uppercase tracking-wider text-blue-700">
+              Kuis 60 Detik
+            </span>
+            <h3 className="mt-1 font-display text-xl font-bold text-ink">
+              Bingung memilih program yang paling pas untuk si kecil?
+            </h3>
+            <p className="mt-1 text-sm text-slate-600">
+              Jawab 4 pertanyaan singkat untuk mendapatkan rekomendasi kelas yang sesuai dengan usia dan minat anak Anda.
+            </p>
+          </div>
+          <ButtonLink href="/kuis" className="shrink-0 whitespace-nowrap">
+            Cari Kelas Cocok (Kuis) 🎯
+          </ButtonLink>
+        </div>
       </section>
 
       <section className="bg-yellow-100/60">

@@ -53,15 +53,17 @@ export default function ProgramPage() {
       </div>
 
       <div className="mt-16 rounded-3xl bg-yellow-100/70 p-8 sm:p-10">
-        <h2 className="font-display text-2xl font-bold text-ink">Belum yakin memilih level?</h2>
+        <span className="font-mono text-xs font-bold uppercase tracking-wider text-coral">
+          Panduan Memilih Kelas
+        </span>
+        <h2 className="mt-2 font-display text-2xl font-bold text-ink">Belum yakin memilih program yang cocok?</h2>
         <p className="mt-3 max-w-2xl leading-7 text-slate-600">
-          Mulai dari trial class. Tim kami akan membantu merekomendasikan program yang paling tepat
-          berdasarkan usia, minat, dan kesiapan anak.
+          Ikuti kuis rekomendasi 60 detik untuk menemukan kelas yang paling sesuai dengan usia, minat, dan tujuan belajar anak, atau langsung jadwalkan sesi trial bersama mentor kami.
         </p>
         <div className="mt-6 flex flex-wrap gap-4">
-          <ButtonLink href="/daftar-trial">Daftar Trial Class</ButtonLink>
-          <ButtonLink href="/kontak" variant="secondary">
-            Konsultasi Dulu
+          <ButtonLink href="/kuis">Ikuti Kuis Rekomendasi (1 Menit) 🎯</ButtonLink>
+          <ButtonLink href="/daftar-trial" variant="secondary">
+            Daftar Trial Langsung
           </ButtonLink>
         </div>
       </div>

@@ -3,7 +3,7 @@ import { getContentSlugs } from "@/lib/content";
 import { absoluteUrl } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const routes = ["/", "/program", "/tentang-kami", "/blog", "/faq", "/kontak", "/daftar-trial"];
+  const routes = ["/", "/program", "/tentang-kami", "/blog", "/faq", "/kontak", "/daftar-trial", "/kuis"];
   const programRoutes = getContentSlugs("program").map((slug) => `/program/${slug}`);
   const blogRoutes = getContentSlugs("blog").map((slug) => `/blog/${slug}`);
 
