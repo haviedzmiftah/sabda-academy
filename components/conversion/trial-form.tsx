@@ -17,7 +17,7 @@ const trialSchema = z.object({
 type TrialFormInput = z.input<typeof trialSchema>;
 type TrialFormValues = z.infer<typeof trialSchema>;
 
-const programs = ["Belum yakin", "Scratch Coding", "Game Development", "Web Development"];
+const programs = ["Belum yakin", "Scratch Coding", "Microsoft Office", "Web Development"];
 
 export function TrialForm() {
   const {

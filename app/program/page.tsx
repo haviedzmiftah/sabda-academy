@@ -8,7 +8,7 @@ import { absoluteUrl } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Program Belajar",
   description:
-    "Jalur belajar coding anak dari usia 7 hingga 17 tahun: Scratch Coding, Game Development, dan Web Development berbasis proyek.",
+    "Jalur belajar teknologi dan coding anak: Scratch Coding, Microsoft Office, dan Web Development berbasis proyek.",
   alternates: { canonical: absoluteUrl("/program") },
 };
 

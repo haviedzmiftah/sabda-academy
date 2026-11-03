@@ -106,9 +106,9 @@ export default function HomePage() {
             ],
             [
               "02",
-              "Game Development",
-              "10–14 tahun",
-              "Mengubah ide menjadi game interaktif yang seru dimainkan.",
+              "Microsoft Office",
+              "10–15 tahun",
+              "Menguasai Word, Excel, dan PowerPoint untuk tugas sekolah, pengolahan data, dan presentasi memukau.",
             ],
             [
               "03",
